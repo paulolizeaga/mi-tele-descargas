@@ -1,6 +1,6 @@
 # Mi tele
 
-Última versión: 1.18
+Última versión: 1.20
 
 [Descargar mi-tele.apk](https://github.com/paulolizeaga/mi-tele-descargas/raw/main/mi-tele.apk)
 
