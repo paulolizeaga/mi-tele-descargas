@@ -1,6 +1,6 @@
 # Shark
 
-Última versión: 1.49
+Última versión: 1.51
 
 [Descargar mi-tele.apk](https://github.com/paulolizeaga/mi-tele-descargas/raw/main/mi-tele.apk)
 
